@@ -67,7 +67,7 @@
                            required
                            name="privacy_policy">
                     <label class="custom-control-label" for="privacy_policy">
-                        Я даю свое
+                        Я даю {{ config("policy.company","") }} свое
                         @if (\Illuminate\Support\Facades\Route::has("policy"))
                             <a href="#agreementModal" data-bs-toggle="modal" data-bs-target="#agreementModal">Согласие на обработку персональных данных</a> и принимаю условия <a href="{{ route("policy") }}" target="_blank">Политики по обработке персональных данных</a>
                         @else
